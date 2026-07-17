@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AdventCompass: Your Offline Companion for Bible Study</title>
+<meta name="description" content="AdventCompass: the Bible in 5 translations, Ellen G. White's complete writings, SDA Bible Commentary, Sabbath School, hymnals in 3 languages, and an offline AI Bible assistant. No signal required, ever." />
+
+<link rel="icon" href="assets/img/logo.png" type="image/png" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Raleway:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">
+    <img src="assets/img/logo.png" alt="" />
+    <svg viewBox="0 0 120 120" class="preloader-ring"><circle cx="60" cy="60" r="54"/></svg>
+  </div>
+  <div class="preloader-word">AdventCompass</div>
+</div>
+
+<!-- Cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top ac-navbar" id="acNavbar">
+  <div class="container">
+    <a class="navbar-brand ac-brand" href="#top">
+      <img src="assets/img/logo.png" alt="AdventCompass" />
+      <span>Advent<em>Compass</em></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#acNav" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="acNav">
+      <ul class="navbar-nav align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#ai">Offline AI</a></li>
+        <li class="nav-item"><a class="nav-link" href="#screenshots">Screenshots</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn ac-btn-nav" href="#download">
+            <span>Get the app</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="ac-hero" id="top">
+  <canvas id="heroCanvas" class="hero-canvas"></canvas>
+  <div class="hero-glow hero-glow-a"></div>
+  <div class="hero-glow hero-glow-b"></div>
+
+  <div class="container hero-inner">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6" data-reveal="up">
+        <h1 class="hero-title">
+          Scripture, offline,<br />
+          <span class="hero-title-accent">wherever your day takes you.</span>
+        </h1>
+        <p class="hero-sub">
+          The Bible in five translations, Ellen G. White's complete writings, the SDA Bible
+          Commentary, Sabbath School, and hymnals in three languages, plus <strong>Hello&nbsp;C</strong>,
+          an on-device AI assistant that answers from what's already in the app and always says
+          where it found it. No signal required, ever.
+        </p>
+        <div class="hero-ctas">
+          <a href="#download" class="btn ac-btn-gold btn-lg magnetic">
+            <svg class="icon-inline" viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>
+            Download for Android
+          </a>
+          <a href="https://github.com/Calvin-Rondozai/AdventCompass" target="_blank" rel="noopener" class="btn ac-btn-ghost btn-lg magnetic">
+            <svg class="icon-inline" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 3.3 5.4 3.6 5.4 3.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 10c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+            View on GitHub
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>100%</strong><span>Offline-first</span></div>
+          <div><strong>5</strong><span>Bible translations</span></div>
+          <div><strong>3</strong><span>Hymnal languages</span></div>
+        </div>
+      </div>
+
+      <div class="col-lg-6" data-reveal="scale">
+        <div class="hero-phones">
+          <div class="hero-phone hero-phone-back tilt-el">
+            <img src="assets/img/Screenshot_20260716_155231.png" alt="Hello C, the offline AI Bible assistant" />
+          </div>
+          <div class="hero-phone hero-phone-front tilt-el">
+            <img src="assets/img/Screenshot_20260716_154950.png" alt="AdventCompass home dashboard" />
+          </div>
+          <div class="hero-float-card hero-float-1">
+            <span class="hero-float-icon"><svg viewBox="0 0 24 24"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6 4V4a1 1 0 0 1 1-1Z"/></svg></span>
+            <div><strong>Genesis 24:6</strong><small>Today's verse</small></div>
+          </div>
+          <div class="hero-float-card hero-float-2">
+            <span class="hero-float-icon"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span>
+            <div><strong>Hymnal</strong><small>EN &middot; chiShona &middot; isiNdebele</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#marquee" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</header>
+
+<!-- MARQUEE -->
+<div class="ac-marquee" id="marquee">
+  <div class="ac-marquee-track">
+    <span>OFFLINE FIRST</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>5 BIBLE TRANSLATIONS</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>ON-DEVICE AI ASSISTANT</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>ELLEN G. WHITE'S WRITINGS</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>SDA BIBLE COMMENTARY</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>SABBATH SCHOOL, AUTO-UPDATED</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>HYMNALS IN 3 LANGUAGES</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>NOTES &amp; PRAYER JOURNAL</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <!-- duplicate for seamless loop -->
+    <span>OFFLINE FIRST</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>5 BIBLE TRANSLATIONS</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>ON-DEVICE AI ASSISTANT</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>ELLEN G. WHITE'S WRITINGS</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>SDA BIBLE COMMENTARY</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>SABBATH SCHOOL, AUTO-UPDATED</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>HYMNALS IN 3 LANGUAGES</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+    <span>NOTES &amp; PRAYER JOURNAL</span><span class="sep"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg></span>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="ac-section" id="features">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="section-kicker">Everything, in one place</span>
+      <h2>One app, the whole library.</h2>
+      <p>Every study tool an Adventist reaches for, bundled for the moments you have no signal at all.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="0">
+        <div class="feature-card tilt-el">
+          <div class="feature-icon" style="--fc:#2563EB"><svg viewBox="0 0 24 24"><path d="M4 5c3-1.5 6-1.5 8 0v14c-2-1.5-5-1.5-8 0V5Z"/><path d="M20 5c-3-1.5-6-1.5-8 0v14c2-1.5 5-1.5 8 0V5Z"/></svg></div>
+          <h3>Bible, 5 translations</h3>
+          <p>NHEB, KJV, ASV, MKJV, and the Shona Contemporary Bible. Switch mid-verse, compare two side by side, and highlight, bookmark, or cross-reference anything.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="80">
+        <div class="feature-card tilt-el">
+          <div class="feature-icon" style="--fc:#D4AF37"><svg viewBox="0 0 24 24"><path d="M6 3h9a3 3 0 0 1 3 3v15l-4-2-4 2-4-2-4 2V6a3 3 0 0 1 3-3Z"/></svg></div>
+          <h3>Ellen G. White's writings</h3>
+          <p>Steps to Christ, The Desire of Ages, The Great Controversy, Patriarchs and Prophets, and dozens more: full text, searchable, offline.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="160">
+        <div class="feature-card tilt-el">
+          <div class="feature-icon" style="--fc:#1E8A5B"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M9 2v4M15 2v4M4 9h16"/></svg></div>
+          <h3>Sabbath School</h3>
+          <p>The current quarterly's adult Bible study guide, auto-downloaded and kept up to date, with your own written answers and highlights saved per lesson.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="0">
+        <div class="feature-card tilt-el">
+          <div class="feature-icon" style="--fc:#7C3AED"><svg viewBox="0 0 24 24"><path d="M4 5c3-1.5 6-1.5 8 0v14c-2-1.5-5-1.5-8 0V5Z"/><path d="M20 5c-3-1.5-6-1.5-8 0v14c2-1.5 5-1.5 8 0V5Z"/></svg></div>
+          <h3>S.D.A. Bible Commentary</h3>
+          <p>Verse-by-verse commentary with every scripture reference tappable: jump straight to the passage without ever losing your place.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="80">
+        <div class="feature-card tilt-el">
+          <div class="feature-icon" style="--fc:#C2410C"><svg viewBox="0 0 24 24"><path d="M12 3a5 5 0 0 1 5 5v3a5 5 0 0 1-10 0V8a5 5 0 0 1 5-5Z"/><path d="M5 12v1a7 7 0 0 0 14 0v-1M12 20v2"/></svg></div>
+          <h3>Hymnal, 3 languages</h3>
+          <p>Christ in Song in English, Kristu MuNzwiyo in chiShona, and UKrestu Esihlabelelweni in isiNdebele, full lyrics, offline.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="160">
+        <div class="feature-card tilt-el">
+          <div class="feature-icon" style="--fc:#60A5FA"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M9 9h7M9 13h7M9 17h4"/></svg></div>
+          <h3>Notes, prayer &amp; habits</h3>
+          <p>Journal a note or sermon on any verse, track answered prayers, and build a daily rhythm of Bible study, prayer, water, and exercise, with streaks that stick.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI SPOTLIGHT -->
+<section class="ac-ai" id="ai">
+  <div class="ai-bg-orb"></div>
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6" data-reveal="right">
+        <span class="section-kicker section-kicker-light">On-device, always private</span>
+        <h2 class="ai-title">Meet <span>Hello&nbsp;C.</span></h2>
+        <p class="ai-sub">
+          An AI Bible assistant that runs entirely on your phone: no server, no internet
+          connection, no account. Ask it anything about the Bible, Ellen White's writings, or the
+          commentary already downloaded in the app, and it answers from that material specifically
+          and tells you exactly where the answer came from.
+        </p>
+        <ul class="ai-points">
+          <li><span>01</span>Downloads once (~800&nbsp;MB), then never touches the network again</li>
+          <li><span>02</span>Answers only from the Bible, EGW, and commentary already in your app</li>
+          <li><span>03</span>Always cites its sources: verse, book, or commentary reference</li>
+        </ul>
+      </div>
+      <div class="col-lg-6" data-reveal="left">
+        <div class="ai-demo-wrap">
+          <div class="ai-phone tilt-el">
+            <img src="assets/img/Screenshot_20260716_155231.png" alt="Hello C chat screen" />
+          </div>
+          <div class="ai-chat-demo">
+            <div class="ai-chat-row user">
+              <div class="ai-bubble user" id="demoQuestion"></div>
+            </div>
+            <div class="ai-chat-row bot">
+              <div class="ai-bubble bot"><span id="demoAnswer"></span><span class="ai-caret">|</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="ac-stats">
+  <div class="container">
+    <div class="row text-center g-4">
+      <div class="col-6 col-lg-3" data-reveal="up">
+        <div class="stat-num" data-count="5">0</div>
+        <div class="stat-label">Bible translations</div>
+      </div>
+      <div class="col-6 col-lg-3" data-reveal="up" data-reveal-delay="80">
+        <div class="stat-num" data-count="45">0</div>
+        <div class="stat-label">EGW books &amp; compilations</div>
+      </div>
+      <div class="col-6 col-lg-3" data-reveal="up" data-reveal-delay="160">
+        <div class="stat-num" data-count="3">0</div>
+        <div class="stat-label">Hymnal languages</div>
+      </div>
+      <div class="col-6 col-lg-3" data-reveal="up" data-reveal-delay="240">
+        <div class="stat-num" data-count="100" data-suffix="%">0</div>
+        <div class="stat-label">Works offline</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCREENSHOTS -->
+<section class="ac-section ac-showcase" id="screenshots">
+  <div class="container-fluid px-lg-5">
+    <div class="section-head" data-reveal="up">
+      <span class="section-kicker">A closer look</span>
+      <h2>Every screen, built to be read.</h2>
+      <p>Drag to explore: these are real screens from the app, not mockups.</p>
+    </div>
+  </div>
+  <div class="showcase-track" id="showcaseTrack">
+    <div class="showcase-card tilt-el"><img src="assets/img/Screenshot_20260716_154950.png" alt="Home dashboard" /><p>Home: today's verse, chapter, goals &amp; streaks</p></div>
+    <div class="showcase-card tilt-el"><img src="assets/img/Screenshot_20260716_154927.png" alt="Bible book list" /><p>The whole Bible, five translations deep</p></div>
+    <div class="showcase-card tilt-el"><img src="assets/img/Screenshot_20260716_155231.png" alt="Hello C AI assistant" /><p>Hello C: ask anything, offline</p></div>
+    <div class="showcase-card tilt-el"><img src="assets/img/Screenshot_20260716_155154.png" alt="More menu" /><p>Sabbath School, EGW, Commentary, Hymnal &amp; more</p></div>
+    <div class="showcase-card tilt-el"><img src="assets/img/Screenshot_20260716_155320.png" alt="Daily devotional" /><p>A new devotional &amp; prayer points, every day</p></div>
+    <div class="showcase-card tilt-el"><img src="assets/img/Screenshot_20260716_155254.png" alt="Hymnal languages" /><p>Sing in English, chiShona, or isiNdebele</p></div>
+    <div class="showcase-card tilt-el"><img src="assets/img/Screenshot_20260716_155144.png" alt="Prayer journal entry" /><p>A private journal for prayer and notes</p></div>
+    <div class="showcase-card tilt-el"><img src="assets/img/Screenshot_20260716_155340.png" alt="Sabbath School quarters" /><p>This quarter's lesson, auto-updated</p></div>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section class="ac-download" id="download">
+  <div class="download-glow"></div>
+  <div class="container">
+    <div class="download-card" data-reveal="up">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-7">
+          <span class="section-kicker section-kicker-light">Early access</span>
+          <h2>Get AdventCompass before it's on Google Play.</h2>
+          <p>
+            The Play Store listing is in review. In the meantime, grab the Android APK straight
+            from GitHub Releases: same app, same offline AI, no waiting.
+          </p>
+          <div class="download-ctas">
+            <a href="https://github.com/Calvin-Rondozai/AdventCompass/releases/latest" target="_blank" rel="noopener" class="btn ac-btn-gold btn-lg magnetic" id="downloadBtn">
+              <svg class="icon-inline" viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>
+              Download APK (GitHub)
+            </a>
+            <span class="badge-soon">
+              <svg viewBox="0 0 24 24"><path d="M3 20.5v-17l14 8.5-14 8.5Z"/></svg>
+              Google Play, coming soon
+            </span>
+          </div>
+          <p class="download-note">
+            Android will warn about "unknown sources" for a direct APK install: that's
+            expected outside the Play Store. Allow it for this file once, from your downloads.
+          </p>
+        </div>
+        <div class="col-lg-5">
+          <div class="download-steps">
+            <div class="step"><span>1</span>Download the APK from the button above</div>
+            <div class="step"><span>2</span>Open it and allow install from this source</div>
+            <div class="step"><span>3</span>Launch AdventCompass, then download the AI model whenever you're ready</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="ac-section" id="faq">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="section-kicker">Questions</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-9">
+        <div class="accordion ac-accordion" id="faqAccordion">
+
+          <div class="accordion-item" data-reveal="up">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                Does AdventCompass really work with no internet at all?
+              </button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Yes. the Bible, EGW's writings, the commentary, hymnals, and (once downloaded) the AI assistant all run entirely from your device. You only need a connection the first time you download the app, the AI model, or a new Sabbath School quarter.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-reveal="up">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                Why isn't it on Google Play yet?
+              </button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">The Play Store listing is currently in review. Rather than make early users wait, the APK is available directly from GitHub Releases in the meantime: it's the exact same build.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-reveal="up">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                Is the AI assistant sending my questions anywhere?
+              </button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">No. Hello C runs a small language model directly on your phone. Nothing you ask it ever leaves your device: there's no server it could send data to even if it wanted to.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-reveal="up">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                What does the AI actually answer from?
+              </button>
+            </h3>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Only the Bible, Ellen G. White's writings, and the SDA Bible Commentary already stored in the app. It's told never to invent an answer from outside knowledge: if the app's content doesn't cover something, it says so plainly instead of guessing.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-reveal="up">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                Is iOS coming?
+              </button>
+            </h3>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Android is the initial release. An iOS build is on the roadmap once Android is stable on Google Play.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="ac-section ac-contact" id="contact">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="section-kicker">Get in touch</span>
+      <h2>Questions, feedback, or a bug to report?</h2>
+      <p>This opens your email app with everything filled in, addressed straight to the developer. No ticket system in between.</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <form class="contact-form" id="contactForm" data-reveal="up" novalidate>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <label for="cName">Name</label>
+              <input type="text" id="cName" name="name" required />
+            </div>
+            <div class="col-md-6">
+              <label for="cEmail">Your email</label>
+              <input type="email" id="cEmail" name="email" required />
+            </div>
+            <div class="col-12">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" name="message" rows="5" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn ac-btn-gold btn-lg magnetic mt-4">
+            <svg class="icon-inline" viewBox="0 0 24 24"><path d="M4 4l16 8-16 8 3-8-3-8Z"/></svg>
+            Send message
+          </button>
+          <p class="contact-note">Addressed to <strong>rondozaicalvin@gmail.com</strong>. Your email app will open with this ready to send.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ac-footer">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <a class="footer-brand" href="#top">
+          <img src="assets/img/logo.png" alt="AdventCompass" />
+          <span>AdventCompass</span>
+        </a>
+        <p>Your offline compass for Bible study: Scripture, EGW's writings, and an on-device AI assistant, wherever you are.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#ai">Offline AI</a></li>
+          <li><a href="#screenshots">Screenshots</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>Get it</h4>
+        <ul>
+          <li><a href="#download">Download</a></li>
+          <li><a href="https://github.com/Calvin-Rondozai/AdventCompass" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h4>Contact</h4>
+        <p class="mb-1">Calvin Rondozai</p>
+        <a class="footer-email" href="mailto:rondozaicalvin@gmail.com">rondozaicalvin@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> AdventCompass. Built for offline Bible study.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
